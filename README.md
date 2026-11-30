@@ -114,6 +114,7 @@ Awesome Remote Work
 - [mob](https://mob.sh) - CLI tool for swift Git Handover.
 
 ## Law
+- [fbar114-form8938-feie2555-cli](https://github.com/hanzili/fbar114-form8938-feie2555-cli) - Open-source, zero-dependency offline Node.js CLI for US remote workers and digital nomads covering 2026 FinCEN 114 FBAR, Form 8938 FATCA, Form 2555 FEIE 330-day Physical Presence Test, and Form 1116 FTC (MIT).
 
 ## Sponsor
 This repository is backed by [MindMac](https://mindmac.app), a user-friendly, fully customizable and **privacy-first** native app that enables seamless connection and effortless chatting with ChatGPT on macOS. It can be highly beneficial for your professional tasks. 
