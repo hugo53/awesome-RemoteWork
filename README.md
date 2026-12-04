@@ -112,6 +112,7 @@ Awesome Remote Work
 - [Notion](https://www.notion.so/) - Software to write, plan, collaborate, and get organized.
 - [Taskade](https://www.taskade.com/) - Realtime organization and collaboration tool for getting things done.
 - [mob](https://mob.sh) - CLI tool for swift Git Handover.
+- [PickerSpin](https://pickerspin.co/team-generator/) - Free, no-signup random name picker and team generator for choosing who presents next or splitting a remote team into breakout groups.
 
 ## Law
 
