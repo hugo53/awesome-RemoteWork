@@ -35,6 +35,7 @@ Awesome Remote Work
 
 ## Hiring Sites
 - [https://himalayas.app](https://himalayas.app) a dedicated remote job board
+- [https://visaspaths.com/guides/live-visa-sponsor-employer-checker-2026/](https://visaspaths.com/guides/live-visa-sponsor-employer-checker-2026/). Zero-login international remote & visa-sponsoring direct-ATS job explorer across 10 countries (with open CC-BY-4.0 hiring dataset).
 - [https://workaline.com/](https://workaline.com/)
 - [https://remotesome.com/](https://remotesome.com/). Full-time remote-first enginnering jobs.
 - [https://whoishiring.io/](https://whoishiring.io/)
