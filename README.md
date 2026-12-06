@@ -93,6 +93,7 @@ Awesome Remote Work
 - [https://europeanremote.com](https://europeanremote.com) - selected European tech opportunities every week in your inbox
 - [https://okjob.io](https://www.okjob.io) - 4 day week job board
 - [https://androiddev.careers](https://androiddev.careers) - Job board for Android Developers
+- [https://workfromhomejobs.io](https://workfromhomejobs.io) - Fully remote US jobs from handpicked employers, pulled from their own hiring systems and checked every 2 hours. Shows the pay and which states each job hires from. Free, no sign-up.
 
 ## Software
 - [Work From Home List](https://wfhlist.io) An Open List of Work From Home Software & Hardware tools.
