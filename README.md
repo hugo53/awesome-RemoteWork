@@ -112,6 +112,7 @@ Awesome Remote Work
 - [Notion](https://www.notion.so/) - Software to write, plan, collaborate, and get organized.
 - [Taskade](https://www.taskade.com/) - Realtime organization and collaboration tool for getting things done.
 - [mob](https://mob.sh) - CLI tool for swift Git Handover.
+- [IMBA Wallet](https://imbawallet.com/) - Multi-chain crypto wallet (USDT, TON, BTC) in Web and Telegram Mini App (`@imbawallet_bot`) with instant virtual Visa/Mastercard cards (Apple Pay/Google Pay), travel eSIMs for 150+ countries, and ~20,000 digital gift cards.
 
 ## Law
 
