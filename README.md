@@ -67,6 +67,7 @@ Awesome Remote Work
 - [https://www.fossjobs.net/](https://www.fossjobs.net/) This is the first website exclusively for Free & Open Source jobs.
 - [https://www.golangprojects.com](https://www.golangprojects.com/golang-remote-jobs.html) Go/Golang jobs, filter on remote jobs
 - [https://jobhunt.ai](https://jobhunt.ai/machinelearning-remote-jobs.html) AI/Machine learning jobs, filter on remote jobs
+- [https://theflyway.work/topics/remote](https://theflyway.work/topics/remote) Remote climate, ESG & social impact jobs and consultancies, with visa-friendly and career-change categories. Totally free.
 - [https://jobspresso.co](https://jobspresso.co/) Curated list of remote jobs  
 - [https://www.skipthedrive.com](https://www.skipthedrive.com/)  Remote opportunities in all industries
 - [https://www.remotejobassistant.com](https://www.remotejobassistant.com)  Remote job assistant that helps you find and land remote jobs.  Specializes in non-technical roles.   
