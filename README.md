@@ -112,6 +112,7 @@ Awesome Remote Work
 - [Notion](https://www.notion.so/) - Software to write, plan, collaborate, and get organized.
 - [Taskade](https://www.taskade.com/) - Realtime organization and collaboration tool for getting things done.
 - [mob](https://mob.sh) - CLI tool for swift Git Handover.
+- [Bundle](https://bundle.direct/) - Team chat, docs, mail, calendar and huddles in one workspace, with imports from Slack and Notion.
 
 ## Law
 
