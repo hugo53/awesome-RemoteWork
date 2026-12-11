@@ -114,6 +114,7 @@ Awesome Remote Work
 - [mob](https://mob.sh) - CLI tool for swift Git Handover.
 
 ## Law
+- [LLCformation.cc](https://llcformation.cc/non-us-founders) - Primary-source 2027 comparison of US LLC formation fees, annual reports, EIN without SSN, and IRS Form 5472 obligations across all 50 states for remote and non-US founders.
 
 ## Sponsor
 This repository is backed by [MindMac](https://mindmac.app), a user-friendly, fully customizable and **privacy-first** native app that enables seamless connection and effortless chatting with ChatGPT on macOS. It can be highly beneficial for your professional tasks. 
