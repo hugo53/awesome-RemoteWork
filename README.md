@@ -112,6 +112,7 @@ Awesome Remote Work
 - [Notion](https://www.notion.so/) - Software to write, plan, collaborate, and get organized.
 - [Taskade](https://www.taskade.com/) - Realtime organization and collaboration tool for getting things done.
 - [mob](https://mob.sh) - CLI tool for swift Git Handover.
+- [Awesome Website Blockers](https://github.com/Eric-World-dev/awesome-website-blockers) - Open-source comparison matrix of website blockers, short-video filters, and distraction-free setup guides for focused remote work.
 
 ## Law
 
