@@ -112,6 +112,7 @@ Awesome Remote Work
 - [Notion](https://www.notion.so/) - Software to write, plan, collaborate, and get organized.
 - [Taskade](https://www.taskade.com/) - Realtime organization and collaboration tool for getting things done.
 - [mob](https://mob.sh) - CLI tool for swift Git Handover.
+- [HireCostIndex](https://hirecostindex.com/) - Free employer-cost calculators for hiring in 10 countries and 5 US states, using official statutory payroll tax and social contribution rates, with direct entity vs EOR vs contractor and W-2 vs 1099 comparisons.
 
 ## Law
 
