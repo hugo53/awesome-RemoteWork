@@ -114,6 +114,7 @@ Awesome Remote Work
 - [mob](https://mob.sh) - CLI tool for swift Git Handover.
 
 ## Law
+- [EntityFeeIndex](https://entityfeeindex.com/) - Free calculators for statutory US LLC formation, foreign qualification, annual report and franchise-tax fees in 15 states, verified against Secretary of State schedules, with first-year and 5-year cost comparisons.
 
 ## Sponsor
 This repository is backed by [MindMac](https://mindmac.app), a user-friendly, fully customizable and **privacy-first** native app that enables seamless connection and effortless chatting with ChatGPT on macOS. It can be highly beneficial for your professional tasks. 
