@@ -87,6 +87,7 @@ Awesome Remote Work
 - [https://uiuxdesignerjobs.com/remote-ui-ux-designer-jobs/](https://uiuxdesignerjobs.com/remote-ui-ux-designer-jobs/) Remote Jobs for UI & UX Designers
 - [https://realjobsfromanywhere.com/](https://realjobsfromanywhere.com/) Curated remote job board with verified remote-first positions across tech and non-tech roles.
 - [https://www.realworkfromanywhere.com/](https://www.realworkfromanywhere.com/) a site for fully location independent jobs. 100% work from anywhere.
+- [https://jobpup.com](https://jobpup.com) Remote jobs sorted by profession, from nurses and lawyers to engineers and writers. Free to use.
 - [https://www.onstrider.com/](https://www.onstrider.com/) Get a remote job with a top international company.
 - [https://www.golangjob.xyz](https://www.golangjob.xyz/remote/jobs) Golang Remote Jobs
 - [https://reactjsjob.com](https://reactjsjob.com/remote/jobs) Remote React Jobs
