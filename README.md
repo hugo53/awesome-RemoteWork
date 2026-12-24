@@ -112,6 +112,7 @@ Awesome Remote Work
 - [Notion](https://www.notion.so/) - Software to write, plan, collaborate, and get organized.
 - [Taskade](https://www.taskade.com/) - Realtime organization and collaboration tool for getting things done.
 - [mob](https://mob.sh) - CLI tool for swift Git Handover.
+- [World Clock & Time Converter](https://play.google.com/store/apps/details?id=com.play3rs.worldclock) - Android world clock with a meeting planner timeline and a working hours band, to find a call slot that suits teammates in other time zones.
 
 ## Law
 
