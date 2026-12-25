@@ -112,6 +112,7 @@ Awesome Remote Work
 - [Notion](https://www.notion.so/) - Software to write, plan, collaborate, and get organized.
 - [Taskade](https://www.taskade.com/) - Realtime organization and collaboration tool for getting things done.
 - [mob](https://mob.sh) - CLI tool for swift Git Handover.
+- [OfferWoo](https://offerwoo.com/en/) - Real-time AI interview assistant grounded in your resume, job description, and project notes, with a native macOS 15+ Apple Silicon app (OS screen-share exclusion) and Web fallback.
 
 ## Law
 
