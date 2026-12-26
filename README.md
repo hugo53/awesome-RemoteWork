@@ -112,6 +112,7 @@ Awesome Remote Work
 - [Notion](https://www.notion.so/) - Software to write, plan, collaborate, and get organized.
 - [Taskade](https://www.taskade.com/) - Realtime organization and collaboration tool for getting things done.
 - [mob](https://mob.sh) - CLI tool for swift Git Handover.
+- [Ratecard](https://ratecard.acebiomedlabs.com/) - Freelance rate calculator: works out the minimum hourly and day rate from your income goal, costs, taxes and billable hours, then builds a client quote. Free calculator, paid plan for saved quotes and invoices.
 
 ## Law
 
