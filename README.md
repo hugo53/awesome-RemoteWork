@@ -97,6 +97,7 @@ Awesome Remote Work
 ## Software
 - [Work From Home List](https://wfhlist.io) An Open List of Work From Home Software & Hardware tools.
 - [Zoom](https://zoom.us/) video conferece tool.
+- [YapCam](https://yapcam.cc/teams) - Free browser voice-following teleprompter and floating webcam prompt for Zoom, Teams, Loom, and remote async video teams.
 - [LambdaTest](https://www.lambdatest.com/) Cross Browser Testing Platform.
 - [Slack](https://slack.com/) for team communication.
 - [Pivotal Tracker](http://www.pivotaltracker.com/) for tracking tasks.
