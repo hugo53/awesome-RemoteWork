@@ -99,6 +99,7 @@ Awesome Remote Work
 - [Zoom](https://zoom.us/) video conferece tool.
 - [LambdaTest](https://www.lambdatest.com/) Cross Browser Testing Platform.
 - [Slack](https://slack.com/) for team communication.
+- [Alook](https://alook.ai/discord-alternative) open-source team and community chat platform with zero per-seat fees (works standalone or with local AI agents).
 - [Pivotal Tracker](http://www.pivotaltracker.com/) for tracking tasks.
 - [Trello](https://trello.com/) free, flexible, and visual way to organize anything with anyone.
 - [Asana](https://asana.com/) team collaboration, projects and tasks management.
