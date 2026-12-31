@@ -112,6 +112,8 @@ Awesome Remote Work
 - [Notion](https://www.notion.so/) - Software to write, plan, collaborate, and get organized.
 - [Taskade](https://www.taskade.com/) - Realtime organization and collaboration tool for getting things done.
 - [mob](https://mob.sh) - CLI tool for swift Git Handover.
+- [NuboTrip](https://nubotrip.com/) - Free global visa/arrival card matrix, roaming vs 5G eSIM calculator, offline bilingual taxi slate, EU261/UK261 flight compensation calculator, and open JSON API / Remote MCP ([repo](https://github.com/YANW-RGB/nubotrip-global-visa-arrival-mcp)).
+
 
 ## Law
 
