@@ -109,6 +109,7 @@ Awesome Remote Work
 - [What Remote Working Means & The Tools We Use at Buffer](https://open.bufferapp.com/remote-working-means-tools-use/), tools used at [Buffer](https://bufferapp.com/).
 - [Timing](https://timingapp.com/) - Automatic time and productivity tracking for Mac. Helps you stay on track with your work (especially important when working remotely). Also ensures that no billable hours get lost if you are billing hourly.
 - [PukkaTeam](https://pukkateam.com) - Remote team presence tool.
+- [FineDot](https://finedot.app/) - Native Apple Silicon Mac-to-Mac remote desktop over LAN or Tailscale with 4:2:2 10-bit text clarity, up to 120 Hz scrolling, and native IME.
 - [Notion](https://www.notion.so/) - Software to write, plan, collaborate, and get organized.
 - [Taskade](https://www.taskade.com/) - Realtime organization and collaboration tool for getting things done.
 - [mob](https://mob.sh) - CLI tool for swift Git Handover.
